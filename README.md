@@ -41,13 +41,20 @@ pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 5. Executar o Projeto
+### 5. Atualizar o arquivo de configuração do projeto
+Crie uma cópia do do arquivo .env.example e atualize os valores de acordo
+```bash
+cp .env.example .env
+```
+
+### 6. Executar o Projeto
 Para iniciar a aplicação, execute:
 ```bash
+docker compose up -d
 python main.py
 ```
 
-### 5.1 Comandos Úteis
+### 6.1 Comandos Úteis
 Após finalizar o projeto, desative o ambiente virtual:
 
 ```bash
