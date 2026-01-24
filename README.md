@@ -7,8 +7,8 @@ Siga os passos abaixo para preparar seu ambiente e rodar o projeto localmente.
 
 ### 1. Clonar o Repositório
 ```bash
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-cd seu-repositorio
+git clone [https://github.com/rodrigo-silva-github/mba-ia-ingestao-busca.git](https://github.com/rodrigo-silva-github/mba-ia-ingestao-busca.git)
+cd mba-ia-ingestao-busca
 ```
 
 ### 2. Criar o Ambiente Virtual
