@@ -1,7 +1,11 @@
+import os
+from dotenv import load_dotenv
 from search import search_prompt
 
+load_dotenv()
+
 def main():
-    print("--- Inicializando Chat com PDF (Gemini + Postgres) ---")
+    print(f"--- Inicializando Chat com PDF ({os.getenv('LLM_PROVIDER')} + Postgres) ---")
     chain = search_prompt()
 
     if not chain:
@@ -21,8 +25,6 @@ def main():
             continue
 
         try:
-            # Executa a busca e resposta
-            # O RetrievalQA espera um dicionário com a chave "query"
             resposta = chain.invoke({"query": pergunta})
             
             print(f"\n🤖 Resposta: {resposta['result']}")
